@@ -1,0 +1,8 @@
+# Dependencies & secrets
+node_modules/
+.env
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

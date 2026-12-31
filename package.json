@@ -1,0 +1,18 @@
+{
+  "name": "advanced-web-project",
+  "version": "1.0.0",
+  "description": "Bookstore ES6+ & Node.js study project (Lesson 1: Foundations & Bridge to Express)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "step1": "node src/01-hello-module.js",
+    "step2": "node src/02-blocking-vs-nonblocking.js",
+    "step3": "node src/03-test-service.js",
+    "http": "node src/04-http-server.js",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

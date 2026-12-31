@@ -1,0 +1,6 @@
+[
+  { "id": "cat-1", "name": "Công nghệ thông tin", "slug": "cong-nghe-thong-tin" },
+  { "id": "cat-2", "name": "Văn học", "slug": "van-hoc" },
+  { "id": "cat-3", "name": "Kinh tế", "slug": "kinh-te" },
+  { "id": "cat-4", "name": "Kỹ năng sống", "slug": "ky-nang-song" }
+]

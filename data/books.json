@@ -1,0 +1,92 @@
+[
+  {
+    "id": "b-01",
+    "title": "Lập trình Node.js cơ bản",
+    "author": "Nguyễn Minh Khoa",
+    "price": 120000,
+    "stock": 15,
+    "categorySlug": "cong-nghe-thong-tin",
+    "description": "Hướng dẫn nền tảng về Node.js, ES6+ modules, bất đồng bộ và Express."
+  },
+  {
+    "id": "b-02",
+    "title": "JavaScript ES6+ Thực Chiến",
+    "author": "Trần Quốc Bảo",
+    "price": 145000,
+    "stock": 20,
+    "categorySlug": "cong-nghe-thong-tin",
+    "description": "Làm chủ arrow function, destructuring, spread/rest, Promise và async/await."
+  },
+  {
+    "id": "b-03",
+    "title": "Xây dựng RESTful API với Express",
+    "author": "Lê Hoàng Nam",
+    "price": 160000,
+    "stock": 12,
+    "categorySlug": "cong-nghe-thong-tin",
+    "description": "Thiết kế API sạch, routing, middleware và xử lý lỗi trong ứng dụng web."
+  },
+  {
+    "id": "b-04",
+    "title": "Số Đỏ",
+    "author": "Vũ Trọng Phụng",
+    "price": 85000,
+    "stock": 30,
+    "categorySlug": "van-hoc",
+    "description": "Tác phẩm trào phúng kinh điển của văn học hiện thực Việt Nam."
+  },
+  {
+    "id": "b-05",
+    "title": "Dế Mèn Phiêu Lưu Ký",
+    "author": "Tô Hoài",
+    "price": 75000,
+    "stock": 25,
+    "categorySlug": "van-hoc",
+    "description": "Hành trình trưởng thành đầy thú vị và bài học nhân văn sâu sắc."
+  },
+  {
+    "id": "b-06",
+    "title": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
+    "author": "Nguyễn Nhật Ánh",
+    "price": 110000,
+    "stock": 18,
+    "categorySlug": "van-hoc",
+    "description": "Câu chuyện tuổi thơ dịu dàng, mộc mạc nơi làng quê Việt Nam."
+  },
+  {
+    "id": "b-07",
+    "title": "Tư Duy Nhanh Và Chậm",
+    "author": "Daniel Kahneman",
+    "price": 195000,
+    "stock": 10,
+    "categorySlug": "kinh-te",
+    "description": "Khám phá hai hệ thống tư duy ảnh hưởng đến quyết định tài chính và đời sống."
+  },
+  {
+    "id": "b-08",
+    "title": "Kinh Tế Học Hài Hước",
+    "author": "Steven D. Levitt",
+    "price": 150000,
+    "stock": 14,
+    "categorySlug": "kinh-te",
+    "description": "Nhìn nhận các vấn đề quen thuộc dưới góc độ dữ liệu và kinh tế học."
+  },
+  {
+    "id": "b-09",
+    "title": "Atomic Habits - Thay Đổi Tí Hon",
+    "author": "James Clear",
+    "price": 165000,
+    "stock": 22,
+    "categorySlug": "ky-nang-song",
+    "description": "Phương pháp xây dựng thói quen tốt và loại bỏ thói quen xấu hiệu quả."
+  },
+  {
+    "id": "b-10",
+    "title": "Đắc Nhân Tâm",
+    "author": "Dale Carnegie",
+    "price": 98000,
+    "stock": 28,
+    "categorySlug": "ky-nang-song",
+    "description": "Nghệ thuật giao tiếp và tạo dựng mối quan hệ bền vững."
+  }
+]
